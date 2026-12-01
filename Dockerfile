@@ -1,6 +1,6 @@
 # Bases oficiais multi-arquitetura: a mesma receita serve amd64 e arm64.
 # Nomes completos (docker.io/...): o Podman pode não saber de qual registro baixar um nome curto.
-FROM docker.io/library/node:22 AS assets
+FROM docker.io/library/node:25 AS assets
 WORKDIR /app
 COPY package.json package-lock.json .npmrc vite.config.ts tsconfig.json ./
 RUN npm ci --no-audit --no-fund
