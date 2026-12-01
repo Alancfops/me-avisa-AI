@@ -8,7 +8,7 @@ COPY resources ./resources
 COPY public ./public
 RUN VITE_APP_NAME="meavisaAi" npm run build
 
-FROM docker.io/library/php:8.4-cli
+FROM docker.io/library/php:8.6-cli
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git unzip libpq-dev libzip-dev \
     && docker-php-ext-install pdo_pgsql bcmath pcntl zip \
