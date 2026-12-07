@@ -40,3 +40,8 @@ yarn-error.log
 
 # Guia pessoal de arquitetura (não vai para o Git)
 /docs/arquitetura-explicada.md
+
+# Claude Code: logs locais de sessão
+.claude/sessions/
+.claude/settings.local.json
+.claude/worktrees/
